@@ -1,0 +1,90 @@
+:root{
+    --prim:rgb(248,200,220);
+    --secondary:rgb(255,250,240);
+    --name: #B71C1C;
+}
+
+body{
+    margin: 0;
+}
+
+#wrapper{
+    background-color:var(--prim) ; 
+    height: 80%;
+    display: flex;
+    flex-direction: row;
+}
+
+header{
+    background-color: var(--secondary);
+    height: 20%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+} 
+
+#name{
+    color: var(--name);
+    font-size: 4vh;
+}
+
+#navBar{
+    font-size: 2vh;
+}
+
+ul{
+    list-style-type: none;
+}
+
+ul li{
+    list-style-type:none;
+    display: inline;
+}
+
+ul li a, ul li a:visited{
+    color: var(--name);
+}
+
+#biodiv{
+    width: 25%;
+    height: 80vh;
+    margin-right: 5px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+/*
+#photo{
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    margin-left: 10%;
+}
+
+#biography{
+    margin: auto;
+    width: 90%;
+    height: 70%;
+    border: 1px solid black;
+    margin-top: 30%;;
+}*/
+
+#postquotediv{
+    width: 75%;
+    height: 80vh;
+    border: 1px solid purple;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#quote{
+    margin: auto;
+    width: 85%;
+    height: 20%;
+    border: 1px solid black;
+}
+
+
